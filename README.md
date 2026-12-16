@@ -14,7 +14,7 @@
 </p>
 
 <p align="center">
-  <sub>Mail · Calendars · Projects · Vaults · Secrets · Errors · Releases · Reviews</sub>
+  <sub>Mail · Calendars · Projects · Invoices · Vaults · Secrets · Errors · Releases · Reviews</sub>
 </p>
 
 <p align="center">
@@ -35,12 +35,13 @@ Every project here is open source, runs on infrastructure you control, and leave
 
 ## The catalogue
 
-The stack is growing. PR Reviewer is next through the door; the rest are ready to run today.
+The stack is growing. Contractor Invoice and PR Reviewer are next through the door; the rest are ready to run today.
 
 | Project | What it gives you | Under the hood |
 | :-- | :-- | :-- |
 | **[Mailflare](https://github.com/hongkongkiwi-cloudflare/cf-mailflare)**<br/><sub>Email & workspace</sub> | Your own Google Workspace: custom-domain mail, calendar, Drive, booking and AI agents. 34 languages, D1 and R2 by default. | `Workers` `D1` `R2` `Email Routing` `Email Sending` |
 | **[It's a Plan](https://github.com/hongkongkiwi-cloudflare/cf-itsaplan)**<br/><sub>Planning</sub> | A Linear alternative where AI agents sit on the same board as your team. Projects, cycles, timelines, docs, dashboards and imports from Linear, Trello and Plane. | `TypeScript` `Docker` |
+| **[Contractor Invoice](https://github.com/hongkongkiwi-cloudflare/cf-contractorinvoice)**<br/><sub>Invoicing</sub> | Invoicing and expenses for contractors: bill clients, track project costs and keep the paperwork in one place. | In development |
 | **[NodeWarden](https://github.com/hongkongkiwi-cloudflare/cf-nodewarden)**<br/><sub>Passwords</sub> | A Bitwarden-compatible vault server with TOTP, passkeys, attachments, live device sync and scheduled backups. Your existing clients keep working. | `Workers` `D1` `R2` `KV` `Durable Objects` |
 | **[OpenWarp](https://github.com/hongkongkiwi-cloudflare/cf-openwarp)**<br/><sub>Secrets</sub> | A Phase-compatible secrets manager: workspaces, environments, CLI injection, provider sync, change requests and client-held encryption. | `Rust` `Workers` `Durable Objects` |
 | **[OSV MCP](https://github.com/hongkongkiwi-cloudflare/cf-osv-mcp)**<br/><sub>Vulnerabilities</sub> | An authenticated MCP server for OSV lookups — one package, a batch, or a full advisory — ready for Claude, Cursor or your own agent. | `Workers` `MCP` `TypeScript` |
