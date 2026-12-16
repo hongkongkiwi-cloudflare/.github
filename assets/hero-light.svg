@@ -1,0 +1,110 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="360" viewBox="0 0 1280 360" fill="none" role="img" aria-labelledby="title">
+  <title id="title">Cloudflare Native — open-source apps for your own Cloudflare account</title>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1280" y2="360" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#FFFDFA"/>
+      <stop offset="1" stop-color="#FFF3E6"/>
+    </linearGradient>
+    <linearGradient id="arc" x1="880" y1="10" x2="1250" y2="350" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#F38020"/>
+      <stop offset="1" stop-color="#FBBF24"/>
+    </linearGradient>
+    <linearGradient id="dotFade" x1="800" y1="0" x2="1280" y2="0" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#fff" stop-opacity="0"/>
+      <stop offset=".45" stop-color="#fff" stop-opacity="1"/>
+      <stop offset="1" stop-color="#fff" stop-opacity=".45"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(1080 180) rotate(90) scale(230)">
+      <stop stop-color="#F38020" stop-opacity=".20"/>
+      <stop offset="1" stop-color="#F38020" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="dots" width="26" height="26" patternUnits="userSpaceOnUse">
+      <circle cx="1.4" cy="1.4" r="1.4" fill="#F38020" fill-opacity=".28"/>
+    </pattern>
+    <mask id="dotMask">
+      <rect x="800" y="0" width="480" height="360" fill="url(#dotFade)"/>
+    </mask>
+    <filter id="soft" x="-40%" y="-40%" width="180%" height="180%">
+      <feGaussianBlur stdDeviation="18"/>
+    </filter>
+    <style>
+      .display { font-family: Inter, ui-sans-serif, -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif; }
+      .mono { font-family: ui-monospace, SFMono-Regular, "SF Mono", Menlo, Consolas, monospace; }
+    </style>
+  </defs>
+
+  <rect width="1280" height="360" fill="url(#bg)"/>
+  <rect x="800" width="480" height="360" fill="url(#dots)" mask="url(#dotMask)"/>
+  <circle cx="1080" cy="180" r="230" fill="url(#glow)"/>
+
+  <!-- edge signal -->
+  <g stroke="url(#arc)" fill="none">
+    <circle cx="1080" cy="180" r="52" stroke-width="1.6" stroke-opacity=".85" stroke-dasharray="3 7"/>
+    <circle cx="1080" cy="180" r="97" stroke-width="1.4" stroke-opacity=".55" stroke-dasharray="3 8"/>
+    <circle cx="1080" cy="180" r="142" stroke-width="1.2" stroke-opacity=".32" stroke-dasharray="3 9"/>
+    <circle cx="1080" cy="180" r="187" stroke-width="1" stroke-opacity=".16" stroke-dasharray="3 10"/>
+  </g>
+  <circle cx="1080" cy="180" r="26" fill="#F38020" fill-opacity=".10" filter="url(#soft)"/>
+  <g>
+    <circle cx="1080" cy="180" r="5" fill="#F38020"/>
+    <circle cx="1080" cy="180" r="1.8" fill="#fff"/>
+
+    <circle cx="1129" cy="198" r="4.5" fill="#F38020"/>
+    <circle cx="1129" cy="198" r="1.6" fill="#fff"/>
+    <circle cx="1040" cy="213" r="3.5" fill="#FB923C"/>
+    <circle cx="1062" cy="131" r="3.5" fill="#EA580C"/>
+
+    <circle cx="1105" cy="273" r="4" fill="#FB923C"/>
+    <circle cx="1105" cy="273" r="1.4" fill="#fff"/>
+    <circle cx="988" cy="147" r="3.5" fill="#F38020"/>
+    <circle cx="1153" cy="118" r="3" fill="#F59E0B"/>
+
+    <circle cx="1201" cy="250" r="3.5" fill="#F38020"/>
+    <circle cx="943" cy="216" r="3" fill="#FB923C"/>
+    <circle cx="1150" cy="59" r="3" fill="#F59E0B"/>
+    <circle cx="1002" cy="13" r="2.5" fill="#F38020" fill-opacity=".7"/>
+    <circle cx="1002" cy="347" r="2.5" fill="#F38020" fill-opacity=".7"/>
+  </g>
+
+  <!-- mark -->
+  <rect x="64" y="54" width="40" height="40" rx="12" fill="#F38020"/>
+  <g stroke="#fff" stroke-width="2.2" stroke-linecap="round" fill="none">
+    <path d="M80 69a7 7 0 0 1 0 10" opacity=".95"/>
+    <path d="M85 64.5a11.5 11.5 0 0 1 0 19" opacity=".7"/>
+    <path d="M90 60a16 16 0 0 1 0 28" opacity=".45"/>
+  </g>
+  <circle cx="75" cy="74" r="2.7" fill="#fff"/>
+
+  <!-- copy -->
+  <text class="mono" x="118" y="78" fill="#C2410C" font-size="12.5" font-weight="700" letter-spacing="2">OPEN SOURCE · CLOUDFLARE NATIVE</text>
+
+  <text class="display" x="64" y="166" fill="#0B1220" font-size="50" font-weight="800" letter-spacing="-1.4">The open-source stack</text>
+  <text class="display" x="64" y="222" fill="#0B1220" font-size="50" font-weight="800" letter-spacing="-1.4">for your own <tspan fill="#EA580C">edge.</tspan></text>
+
+  <text class="display" x="64" y="262" fill="#475569" font-size="17" font-weight="400">Email, planning, passwords, secrets, error tracking and code review —</text>
+  <text class="display" x="64" y="286" fill="#475569" font-size="17" font-weight="400">all running in your Cloudflare account, not ours.</text>
+
+  <!-- chips -->
+  <g class="mono" font-size="12.5" font-weight="600">
+    <rect x="64" y="306" width="82" height="30" rx="15" fill="#fff" stroke="#F3D3B3"/>
+    <text x="78" y="325.5" fill="#9A3412">Workers</text>
+
+    <rect x="156" y="306" width="45" height="30" rx="15" fill="#fff" stroke="#F3D3B3"/>
+    <text x="170" y="325.5" fill="#9A3412">D1</text>
+
+    <rect x="211" y="306" width="45" height="30" rx="15" fill="#fff" stroke="#F3D3B3"/>
+    <text x="225" y="325.5" fill="#9A3412">R2</text>
+
+    <rect x="266" y="306" width="124" height="30" rx="15" fill="#fff" stroke="#F3D3B3"/>
+    <text x="280" y="325.5" fill="#9A3412">Durable Objects</text>
+
+    <rect x="400" y="306" width="62" height="30" rx="15" fill="#fff" stroke="#F3D3B3"/>
+    <text x="414" y="325.5" fill="#9A3412">Email</text>
+
+    <rect x="472" y="306" width="42" height="30" rx="15" fill="#fff" stroke="#F3D3B3"/>
+    <text x="486" y="325.5" fill="#9A3412">AI</text>
+
+    <rect x="524" y="306" width="112" height="30" rx="15" fill="#fff" stroke="#F3D3B3"/>
+    <text x="538" y="325.5" fill="#9A3412">Zero trust</text>
+  </g>
+</svg>
