@@ -35,7 +35,7 @@ Every public project here is open source, runs on infrastructure you control, an
 
 ## The catalogue
 
-The stack is growing. Tiny Company, Meet Bot and PR Reviewer are in development; the rest are ready to run today.
+The stack is growing. Tiny Company, Meet Bot, PR Reviewer and Pulumi Flare are in development; the rest are ready to run today.
 
 | Project | What it gives you | Under the hood |
 | :-- | :-- | :-- |
@@ -49,6 +49,7 @@ The stack is growing. Tiny Company, Meet Bot and PR Reviewer are in development;
 | **[SlapDrop](https://github.com/hongkongkiwi-cloudflare/cf-slapdrop)**<br/><sub>Releases</sub> | Android APK distribution without Google Play: direct-to-R2 uploads, QR install pages, version history and passcodes. English, 繁中 and 简中. | `Workers` `R2` `D1` |
 | **[Rustrak](https://github.com/hongkongkiwi-cloudflare/cf-rustrak)**<br/><sub>Observability</sub> | Sentry-compatible error tracking, logs, transactions, release health and AI-agent traces in one small Rust process. Change one URL; keep your SDK. | `Rust` `Sentry protocol` `SQLite` `Docker` |
 | **[Meet Bot](https://github.com/hongkongkiwi-cloudflare/cf-meet-bot)**<br/><sub>Meetings · in development</sub> | A Google Meet assistant with operator-assisted capture, delayed transcription, summaries, Linear approvals and Google Docs or Slack export. | `Rust` `Containers` `Workers` `D1` `R2` |
+| **[Pulumi Flare](https://github.com/hongkongkiwi-cloudflare/cf-pulumi-flare)**<br/><sub>Infrastructure state · in development</sub> | A Pulumi-compatible state and update backend. The stock `pulumi` CLI works against your own Worker, with stack history in D1 and checkpoints in R2. | `Workers` `D1` `R2` |
 | **[PR Reviewer](https://github.com/hongkongkiwi-cloudflare/cf-pr-reviewer)**<br/><sub>Code review · in development</sub> | A GitHub App, CLI and dashboard that review pull requests with deterministic checks plus AI, learn from human feedback and prepare verified follow-up PRs. | `Workers` `KV` `Vectorize` `Workers AI` `Access` |
 
 Each ready project carries a copy-paste deploy section in its README.
@@ -60,8 +61,8 @@ This is what a full application stack looks like without a single virtual machin
 | Layer | What Cloudflare provides | Where you see it |
 | :-- | :-- | :-- |
 | **Compute** | Workers for request-time code, Containers for long-running services | Every app; Rustrak, It's a Plan and Meet Bot ship as containers |
-| **Data** | D1 for SQLite at the edge, Durable Objects for per-tenant SQLite and coordination | Mailflare, NodeWarden, SlapDrop, OpenWarp, Meet Bot, Tiny Company, PR Reviewer |
-| **Storage** | R2 for files, with no egress fees | Mailflare, NodeWarden, SlapDrop, Meet Bot, Tiny Company |
+| **Data** | D1 for SQLite at the edge, Durable Objects for per-tenant SQLite and coordination | Mailflare, NodeWarden, SlapDrop, OpenWarp, Meet Bot, Tiny Company, PR Reviewer, Pulumi Flare |
+| **Storage** | R2 for files, with no egress fees | Mailflare, NodeWarden, SlapDrop, Meet Bot, Tiny Company, Pulumi Flare |
 | **Cache & memory** | KV for hot state, Vectorize for embeddings, Workers AI for inference | NodeWarden, PR Reviewer |
 | **Messaging** | Email Routing and Email Sending for real domain mail | Mailflare |
 | **Access** | Cloudflare Access in front of internal tools | PR Reviewer |
