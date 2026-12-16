@@ -14,6 +14,10 @@
 </p>
 
 <p align="center">
+  <sub>Mail · Calendars · Projects · Vaults · Secrets · Errors · Releases · Reviews</sub>
+</p>
+
+<p align="center">
   <a href="#the-catalogue"><b>Catalogue</b></a> &nbsp;·&nbsp;
   <a href="#the-platform"><b>Platform</b></a> &nbsp;·&nbsp;
   <a href="#deploy"><b>Deploy</b></a> &nbsp;·&nbsp;
