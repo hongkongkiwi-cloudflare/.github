@@ -49,7 +49,7 @@ The stack is growing. PR Reviewer is next through the door; the rest are ready t
 | **[Rustrak](https://github.com/hongkongkiwi-cloudflare/cf-rustrak)**<br/><sub>Observability</sub> | Sentry-compatible error tracking, logs, transactions, release health and AI-agent traces in one small Rust process. Change one URL; keep your SDK. | `Rust` `Sentry protocol` `SQLite` `Docker` |
 | **[PR Reviewer](https://github.com/hongkongkiwi-cloudflare/cf-pr-reviewer)**<br/><sub>Code review · in development</sub> | A GitHub App, CLI and dashboard that review pull requests with deterministic checks plus AI, learn from human feedback and prepare verified follow-up PRs. | `Workers` `KV` `Vectorize` `Workers AI` `Access` |
 
-Every repository carries a copy-paste deploy section.
+Each ready project carries a copy-paste deploy section in its README.
 
 ## The platform
 
@@ -70,7 +70,7 @@ This is what a full application stack looks like without a single virtual machin
 
 ## Deploy
 
-Every project is a normal Wrangler project: the configuration, migrations and bindings live in the repo, and the secrets live in your account.
+Workers-native projects are normal Wrangler projects: the configuration, migrations and bindings live in the repo, and the secrets live in your account.
 
 ```sh
 # 1. Pick a project
