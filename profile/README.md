@@ -14,7 +14,7 @@
 </p>
 
 <p align="center">
-  <sub>Mail · Calendars · Projects · Invoices · Vaults · Secrets · Errors · Releases · Reviews</sub>
+  <sub>Mail · Calendars · Meetings · Projects · Invoices · Vaults · Secrets · Errors · Releases · Reviews</sub>
 </p>
 
 <p align="center">
@@ -35,19 +35,20 @@ Every project here is open source, runs on infrastructure you control, and leave
 
 ## The catalogue
 
-The stack is growing. Contractor Invoice and PR Reviewer are next through the door; the rest are ready to run today.
+The stack is growing. Tiny Company, Meet Bot and PR Reviewer are in development; the rest are ready to run today.
 
 | Project | What it gives you | Under the hood |
 | :-- | :-- | :-- |
 | **[Mailflare](https://github.com/hongkongkiwi-cloudflare/cf-mailflare)**<br/><sub>Email & workspace</sub> | Your own Google Workspace: custom-domain mail, calendar, Drive, booking and AI agents. 34 languages, D1 and R2 by default. | `Workers` `D1` `R2` `Email Routing` `Email Sending` |
 | **[It's a Plan](https://github.com/hongkongkiwi-cloudflare/cf-itsaplan)**<br/><sub>Planning</sub> | A Linear alternative where AI agents sit on the same board as your team. Projects, cycles, timelines, docs, dashboards and imports from Linear, Trello and Plane. | `TypeScript` `Docker` |
-| **[Contractor Invoice](https://github.com/hongkongkiwi-cloudflare/cf-contractorinvoice)**<br/><sub>Invoicing</sub> | Invoicing and expenses for contractors: bill clients, track project costs and keep the paperwork in one place. | In development |
+| **Tiny Company**<br/><sub>Back office · in development</sub> | Quotations, invoices, expenses, client documents and Hong Kong company secretary records for one small company per installation. | `Workers` `D1` `R2` |
 | **[NodeWarden](https://github.com/hongkongkiwi-cloudflare/cf-nodewarden)**<br/><sub>Passwords</sub> | A Bitwarden-compatible vault server with TOTP, passkeys, attachments, live device sync and scheduled backups. Your existing clients keep working. | `Workers` `D1` `R2` `KV` `Durable Objects` |
 | **[OpenWarp](https://github.com/hongkongkiwi-cloudflare/cf-openwarp)**<br/><sub>Secrets</sub> | A Phase-compatible secrets manager: workspaces, environments, CLI injection, provider sync, change requests and client-held encryption. | `Rust` `Workers` `Durable Objects` |
 | **[OSV MCP](https://github.com/hongkongkiwi-cloudflare/cf-osv-mcp)**<br/><sub>Vulnerabilities</sub> | An authenticated MCP server for OSV lookups — one package, a batch, or a full advisory — ready for Claude, Cursor or your own agent. | `Workers` `MCP` `TypeScript` |
 | **[IP Security Analyzer](https://github.com/hongkongkiwi-cloudflare/cf-ip-security-analyzer)**<br/><sub>Network forensics</sub> | VPN, proxy and hosting detection with reputation, geo, header checks and a WebRTC leak test. One file, one Worker. | `Worker` `IPinfo` `AbuseIPDB` |
 | **[SlapDrop](https://github.com/hongkongkiwi-cloudflare/cf-slapdrop)**<br/><sub>Releases</sub> | Android APK distribution without Google Play: direct-to-R2 uploads, QR install pages, version history and passcodes. English, 繁中 and 简中. | `Workers` `R2` `D1` |
 | **[Rustrak](https://github.com/hongkongkiwi-cloudflare/cf-rustrak)**<br/><sub>Observability</sub> | Sentry-compatible error tracking, logs, transactions, release health and AI-agent traces in one small Rust process. Change one URL; keep your SDK. | `Rust` `Sentry protocol` `SQLite` `Docker` |
+| **[Meet Bot](https://github.com/hongkongkiwi-cloudflare/cf-meet-bot)**<br/><sub>Meetings · in development</sub> | A Google Meet assistant with operator-assisted capture, delayed transcription, summaries, Linear approvals and Google Docs or Slack export. | `Rust` `Containers` `Workers` `D1` `R2` |
 | **[PR Reviewer](https://github.com/hongkongkiwi-cloudflare/cf-pr-reviewer)**<br/><sub>Code review · in development</sub> | A GitHub App, CLI and dashboard that review pull requests with deterministic checks plus AI, learn from human feedback and prepare verified follow-up PRs. | `Workers` `KV` `Vectorize` `Workers AI` `Access` |
 
 Each ready project carries a copy-paste deploy section in its README.
@@ -58,9 +59,9 @@ This is what a full application stack looks like without a single virtual machin
 
 | Layer | What Cloudflare provides | Where you see it |
 | :-- | :-- | :-- |
-| **Compute** | Workers for request-time code, Containers for long-running services | Every app; Rustrak and It's a Plan ship as containers |
-| **Data** | D1 for SQLite at the edge, Durable Objects for per-tenant SQLite and coordination | Mailflare, NodeWarden, SlapDrop, OpenWarp, PR Reviewer |
-| **Storage** | R2 for files, with no egress fees | Mailflare, NodeWarden, SlapDrop |
+| **Compute** | Workers for request-time code, Containers for long-running services | Every app; Rustrak, It's a Plan and Meet Bot ship as containers |
+| **Data** | D1 for SQLite at the edge, Durable Objects for per-tenant SQLite and coordination | Mailflare, NodeWarden, SlapDrop, OpenWarp, Meet Bot, Tiny Company, PR Reviewer |
+| **Storage** | R2 for files, with no egress fees | Mailflare, NodeWarden, SlapDrop, Meet Bot, Tiny Company |
 | **Cache & memory** | KV for hot state, Vectorize for embeddings, Workers AI for inference | NodeWarden, PR Reviewer |
 | **Messaging** | Email Routing and Email Sending for real domain mail | Mailflare |
 | **Access** | Cloudflare Access in front of internal tools | PR Reviewer |
