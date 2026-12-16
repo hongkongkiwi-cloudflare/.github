@@ -35,15 +35,15 @@ The stack is growing. PR Reviewer is next through the door; the rest are ready t
 
 | Project | What it gives you | Under the hood |
 | :-- | :-- | :-- |
-| **[Mailflare](https://github.com/hongkongkiwi-cloudflare/cf-mailflare)**<br/><sub>Email & workspace</sub> | A Google Workspace of your own: custom-domain mail, calendar, Drive, booking and AI agents. 34 languages, D1 and R2 by default. | `Workers` `D1` `R2` `Email Routing` `Email Sending` |
-| **[It's a Plan](https://github.com/hongkongkiwi-cloudflare/cf-itsaplan)**<br/><sub>Planning</sub> | A Linear alternative where AI agents work the same board as your team. Projects, cycles, timelines, docs, dashboards and imports from Linear, Trello and Plane. | `TypeScript` `Docker` `Containers` |
+| **[Mailflare](https://github.com/hongkongkiwi-cloudflare/cf-mailflare)**<br/><sub>Email & workspace</sub> | Your own Google Workspace: custom-domain mail, calendar, Drive, booking and AI agents. 34 languages, D1 and R2 by default. | `Workers` `D1` `R2` `Email Routing` `Email Sending` |
+| **[It's a Plan](https://github.com/hongkongkiwi-cloudflare/cf-itsaplan)**<br/><sub>Planning</sub> | A Linear alternative where AI agents sit on the same board as your team. Projects, cycles, timelines, docs, dashboards and imports from Linear, Trello and Plane. | `TypeScript` `Docker` |
 | **[NodeWarden](https://github.com/hongkongkiwi-cloudflare/cf-nodewarden)**<br/><sub>Passwords</sub> | A Bitwarden-compatible vault server with TOTP, passkeys, attachments, live device sync and scheduled backups. Your existing clients keep working. | `Workers` `D1` `R2` `KV` `Durable Objects` |
 | **[OpenWarp](https://github.com/hongkongkiwi-cloudflare/cf-openwarp)**<br/><sub>Secrets</sub> | A Phase-compatible secrets manager: workspaces, environments, CLI injection, provider sync, change requests and client-held encryption. | `Rust` `Workers` `Durable Objects` |
 | **[OSV MCP](https://github.com/hongkongkiwi-cloudflare/cf-osv-mcp)**<br/><sub>Vulnerabilities</sub> | An authenticated MCP server for OSV lookups — one package, a batch, or a full advisory — ready for Claude, Cursor or your own agent. | `Workers` `MCP` `TypeScript` |
 | **[IP Security Analyzer](https://github.com/hongkongkiwi-cloudflare/cf-ip-security-analyzer)**<br/><sub>Network forensics</sub> | VPN, proxy and hosting detection with reputation, geo, header checks and a WebRTC leak test. One file, one Worker. | `Worker` `IPinfo` `AbuseIPDB` |
 | **[SlapDrop](https://github.com/hongkongkiwi-cloudflare/cf-slapdrop)**<br/><sub>Releases</sub> | Android APK distribution without Google Play: direct-to-R2 uploads, QR install pages, version history and passcodes. English, 繁中 and 简中. | `Workers` `R2` `D1` |
 | **[Rustrak](https://github.com/hongkongkiwi-cloudflare/cf-rustrak)**<br/><sub>Observability</sub> | Sentry-compatible error tracking, logs, transactions, release health and AI-agent traces in one small Rust process. Change one URL; keep your SDK. | `Rust` `Sentry protocol` `SQLite` `Docker` |
-| **[PR Reviewer](https://github.com/hongkongkiwi-cloudflare/cf-pr-reviewer)**<br/><sub>Code review · in development</sub> | A GitHub App, CLI and dashboard that review pull requests with deterministic checks plus AI, learn from human feedback and prepare verified fixes. | `Workers` `KV` `Vectorize` `Workers AI` `Access` |
+| **[PR Reviewer](https://github.com/hongkongkiwi-cloudflare/cf-pr-reviewer)**<br/><sub>Code review · in development</sub> | A GitHub App, CLI and dashboard that review pull requests with deterministic checks plus AI, learn from human feedback and prepare verified follow-up PRs. | `Workers` `KV` `Vectorize` `Workers AI` `Access` |
 
 Every repository carries a copy-paste deploy section.
 
@@ -107,7 +107,7 @@ Rustrak's compose file is the entire install. It's a Plan documents Docker, Rail
 
 ## Standing on shoulders
 
-Mailflare, NodeWarden, It's a Plan, Rustrak and IP Security Analyzer are maintained here as Cloudflare-focused forks of their upstream projects. OSV MCP is a TypeScript port of [StacklokLabs/osv-mcp](https://github.com/StacklokLabs/osv-mcp), and OpenWarp is an independent implementation inspired by Phase's public documentation.
+Mailflare, NodeWarden, It's a Plan, Rustrak and IP Security Analyzer are maintained here as forks of their upstream projects. OSV MCP is a TypeScript port of [StacklokLabs/osv-mcp](https://github.com/StacklokLabs/osv-mcp), and OpenWarp is an independent implementation inspired by Phase's public documentation.
 
 Each repository keeps its own license and credits its upstream. Check the license before you fork or redistribute.
 
