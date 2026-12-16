@@ -14,7 +14,7 @@
 </p>
 
 <p align="center">
-  <sub>Mail · Calendars · Meetings · Projects · Invoices · Vaults · Secrets · Errors · Releases · Reviews</sub>
+  <sub>Mail · Calendars · Meetings · Projects · Vaults · Secrets · Errors · Releases · Reviews</sub>
 </p>
 
 <p align="center">
@@ -35,13 +35,12 @@ Every public project here is open source, runs on infrastructure you control, an
 
 ## The catalogue
 
-The stack is growing. Tiny Company, Meet Bot, PR Reviewer and Pulumi Flare are in development; the rest are ready to run today.
+The stack is growing. Meet Bot, PR Reviewer and Pulumi Flare are in development; the rest are ready to run today.
 
 | Project | What it gives you | Under the hood |
 | :-- | :-- | :-- |
 | **[Mailflare](https://github.com/hongkongkiwi-cloudflare/cf-mailflare)**<br/><sub>Email & workspace</sub> | Your own Google Workspace: custom-domain mail, calendar, Drive, booking and AI agents. 34 languages, D1 and R2 by default. | `Workers` `D1` `R2` `Email Routing` `Email Sending` |
 | **[It's a Plan](https://github.com/hongkongkiwi-cloudflare/cf-itsaplan)**<br/><sub>Planning</sub> | A Linear alternative where AI agents sit on the same board as your team. Projects, cycles, timelines, docs, dashboards and imports from Linear, Trello and Plane. | `TypeScript` `Docker` |
-| **Tiny Company**<br/><sub>Back office · in development</sub> | Quotations, invoices, expenses, client documents and Hong Kong company secretary records for one small company per installation. | `Workers` `D1` `R2` |
 | **[NodeWarden](https://github.com/hongkongkiwi-cloudflare/cf-nodewarden)**<br/><sub>Passwords</sub> | A Bitwarden-compatible vault server with TOTP, passkeys, attachments, live device sync and scheduled backups. Your existing clients keep working. | `Workers` `D1` `R2` `KV` `Durable Objects` |
 | **[OpenWarp](https://github.com/hongkongkiwi-cloudflare/cf-openwarp)**<br/><sub>Secrets</sub> | A Phase-compatible secrets manager: workspaces, environments, CLI injection, provider sync, change requests and client-held encryption. | `Rust` `Workers` `Durable Objects` |
 | **[OSV MCP](https://github.com/hongkongkiwi-cloudflare/cf-osv-mcp)**<br/><sub>Vulnerabilities</sub> | An authenticated MCP server for OSV lookups — one package, a batch, or a full advisory — ready for Claude, Cursor or your own agent. | `Workers` `MCP` `TypeScript` |
@@ -61,8 +60,8 @@ This is what a full application stack looks like without a single virtual machin
 | Layer | What Cloudflare provides | Where you see it |
 | :-- | :-- | :-- |
 | **Compute** | Workers for request-time code, Containers for long-running services | Every app; Rustrak, It's a Plan and Meet Bot ship as containers |
-| **Data** | D1 for SQLite at the edge, Durable Objects for per-tenant SQLite and coordination | Mailflare, NodeWarden, SlapDrop, OpenWarp, Meet Bot, Tiny Company, PR Reviewer, Pulumi Flare |
-| **Storage** | R2 for files, with no egress fees | Mailflare, NodeWarden, SlapDrop, Meet Bot, Tiny Company, Pulumi Flare |
+| **Data** | D1 for SQLite at the edge, Durable Objects for per-tenant SQLite and coordination | Mailflare, NodeWarden, SlapDrop, OpenWarp, Meet Bot, PR Reviewer, Pulumi Flare |
+| **Storage** | R2 for files, with no egress fees | Mailflare, NodeWarden, SlapDrop, Meet Bot, Pulumi Flare |
 | **Cache & memory** | KV for hot state, Vectorize for embeddings, Workers AI for inference | NodeWarden, PR Reviewer |
 | **Messaging** | Email Routing and Email Sending for real domain mail | Mailflare |
 | **Access** | Cloudflare Access in front of internal tools | PR Reviewer |
