@@ -31,7 +31,7 @@ Cloudflare has become a complete platform: compute, SQL, object storage, queues,
 
 That is what this org is building.
 
-Every project here is open source, runs on infrastructure you control, and leaves the data where it belongs. No control plane in the middle, no per-seat meter, no server to babysit. Fork one, put it on your domain, hand it to your team.
+Every public project here is open source, runs on infrastructure you control, and leaves the data where it belongs. No control plane in the middle, no per-seat meter, no server to babysit. Fork one, put it on your domain, hand it to your team.
 
 ## The catalogue
 
